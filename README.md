@@ -1,0 +1,2 @@
+# drug_management_system_deploymentspd
+基于Flask框架开发的药品管理系统，用于药品信息的增删改查管理，适用于本科生演示软件系统开发。 
